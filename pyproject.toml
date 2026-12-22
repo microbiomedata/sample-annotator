@@ -54,7 +54,7 @@ deepdiff = "^8.4.2"
 
 [tool.poetry.group.dev.dependencies]
 autopep8 = "^2.0"
-black = "^24.0"
+black = ">=24,<27"
 click = "^8.1" # recommended by deptry
 deptry = "^0.21.2"
 jsonschema = "^4.21" # recommended by deptry
