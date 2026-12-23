@@ -62,7 +62,7 @@ linkml-runtime = "^1.8" # recommended by deptry
 matplotlib = "^3.9.2" # for notebooks/DataGood-NMDC-Code.ipynb
 nltk = "^3.8" # for notebooks/DataGood-NMDC-Code.ipynb
 pydantic = "^2.10" # recommended by deptry
-pytest = "^8.0"
+pytest = ">=8,<10"
 requests = "^2.32.2" # recommended by deptry
 seaborn = "^0.13" # for notebooks/DataGood-NMDC-Code.ipynb
 sqlalchemy = "^2.0" # for notebooks/DataGood-NMDC-Code.ipynb
